@@ -93,5 +93,5 @@ It can be extended further by:
 ---
 
 ## 👨‍💻 Author  
-*Your Name*  
-📧 *your.email@example.com*  
+*Shruti Anghan*  
+ 
